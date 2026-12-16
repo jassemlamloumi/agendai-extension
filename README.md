@@ -28,4 +28,8 @@ Extension Chrome locale et légère de gestion d'agenda et d'événements avec c
 ├── popup.html
 ├── popup.js
 ├── icon.png
+<<<<<<< HEAD
 └── README.md
+=======
+└── README.md
+>>>>>>> 35076f3 (Initial commit: Agend'AI extension)
